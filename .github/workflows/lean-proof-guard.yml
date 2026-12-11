@@ -1,0 +1,24 @@
+# Environment audit and clean kernel replay (lake check) of the proof library, run by the reusable workflow of carlok/lean-proof-guard
+# and configured by lean-proof-guard.toml. The same full commit of lean-proof-guard goes in `uses:` and in `guard_ref`.
+name: lean-proof-guard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    uses: carlok/lean-proof-guard/.github/workflows/guard.yml@b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
+    with:
+      guard_ref: b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
