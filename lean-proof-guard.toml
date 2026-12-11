@@ -1,6 +1,8 @@
 # Configuration of the lean-proof-guard checks for the proof library (the Lake package at the
 # repository root), run by .github/workflows/lean-proof-guard.yml. The Palomar package in
-# palomar/theorem1 has its own configuration and workflow (lean-proof-guard-palomar.yml).
+# palomar/theorem1 is not covered: it reaches the library by a path dependency (../..), outside
+# the directory that the sandboxes of lake comparator and lake check expose; palomar-theorem1.yml
+# keeps checking it.
 # Every key and default:
 # https://github.com/carlok/lean-proof-guard/blob/b5aa952357f10aee4c5004f6a295bf2e35cbf0f9/examples/lean-proof-guard.toml
 
@@ -40,7 +42,7 @@ module_prefixes = [
 ]
 
 [comparator]
-# The pinned statements live in palomar/theorem1 and are checked by lean-proof-guard-palomar.yml.
+# The pinned statements live in palomar/theorem1 (see above); there is none at the root.
 enabled = false
 
 [kernel_check]
