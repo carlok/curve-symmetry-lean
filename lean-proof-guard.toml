@@ -1,0 +1,48 @@
+# Configuration of the lean-proof-guard checks for the proof library (the Lake package at the
+# repository root), run by .github/workflows/lean-proof-guard.yml. The Palomar package in
+# palomar/theorem1 has its own configuration and workflow (lean-proof-guard-palomar.yml).
+# Every key and default:
+# https://github.com/carlok/lean-proof-guard/blob/b5aa952357f10aee4c5004f6a295bf2e35cbf0f9/examples/lean-proof-guard.toml
+
+[env_audit]
+# CurveSymmetry imports the whole library.
+roots = ["CurveSymmetry"]
+# The library's modules have flat names (lean/<Module>.lean), so every one is listed: these are the
+# 109 roots of lean_lib CurveSymmetry in lakefile.toml. Keep the two lists equal; a module
+# missing here is not audited.
+module_prefixes = [
+    "RotationSupport", "Irreducibility", "RealLocus", "Elimination", "GeometricRotation",
+    "RotationGroup", "Translation", "EuclideanCenter", "ChangeCenter", "DirectBound", "Reflection",
+    "EuclideanParameters", "ReflectionBound", "FamilyQuadratic", "Blowup", "FamilyIrreducibility",
+    "FamilyRealLocus", "FamilyRotations", "Fermat", "Sharpness", "RealEquation", "EqualityForm",
+    "Normalization", "ExtremalClassification", "IsometryInterface", "CartesianCoordinates",
+    "CartesianReal", "CartesianDescent", "DirectIsometries", "PaperBounds", "FamilySingularities",
+    "FamilyCharts", "FamilyTransport", "SphereGeometry", "FamilyProjective", "MobiusPair",
+    "FamilyMobiusPullback", "FamilyBidegree", "FamilyGlobalTransport", "HomogeneousDifferential",
+    "PolynomialDifferential", "HomogeneousCharts", "FamilyGlobalSingularities", "AffineClosure",
+    "ProjectiveBoundary", "MixedCornerClosure", "ReciprocalCornerClosure",
+    "OtherMixedCornerClosure", "AffineChartImages", "ProjectiveChartMaps", "AffineZariskiTopology",
+    "PolynomialZariskiMaps", "CoordinateExchange", "InversionDenominators", "InversionContinuity",
+    "SimultaneousInversion", "ProjectiveClosureGluing", "ProjectiveAtlasTopology",
+    "ProjectiveAtlasClosure", "ProjectiveAtlasOpenCover", "ProjectiveAffineEmbedding",
+    "ProjectiveAtlasEmbeddings", "ProjectiveAtlasUniqueness", "ProjectiveCurveIrreducibility",
+    "FamilySphereDilation", "FamilySphereInversion", "FamilySphereClassification",
+    "PaperFamilyGeometry", "FamilyAmbientGroup", "FamilyDihedral", "FamilyEuclidean",
+    "FamilyAlgebraic", "FamilyParameterArc", "FamilyCircleSections", "BinaryTangentDirections",
+    "QuinticExample", "OrdinaryMultiplePoints", "IsometrySign", "RadialAntiForm",
+    "FamilyFunctionField", "QuadraticIntegralClosure", "QuadraticDedekind", "QuadraticRing",
+    "DedekindPlaces", "QuadraticPlaces", "QuadraticInfinity", "FamilyBranchPoints",
+    "QuadraticDifferentials", "LocalDifferentials", "PlaceDifferentials", "PlaceUniformizers",
+    "InfinityDifferentials", "HolomorphicDifferentials", "InfinityRegularity", "HolomorphicSpace",
+    "HolomorphicBasis", "HolomorphicSpan", "FunctionFieldGenus", "FamilyGenus", "KummerField",
+    "FermatHolomorphic", "QuarticComparison", "KummerLocal", "KummerPlaces", "FermatInfinity",
+    "FermatSplit", "FermatGenus", "PaperRemarks", "CurveSymmetry"
+]
+
+[comparator]
+# The pinned statements live in palomar/theorem1 and are checked by lean-proof-guard-palomar.yml.
+enabled = false
+
+[kernel_check]
+# Mathlib is a dependency, so this runs weekly and on manual runs, with --paranoid ("auto").
+# The default target is CurveSymmetry, the whole library.
