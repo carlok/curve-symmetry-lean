@@ -1,0 +1,21 @@
+# Configuration of the lean-proof-guard checks for the Palomar package palomar/theorem1, run by
+# .github/workflows/lean-proof-guard-palomar.yml. Every key and default:
+# https://github.com/carlok/lean-proof-guard/blob/d2fff48b4596966544f686c52b9e8d2371d91133/examples/lean-proof-guard.toml
+
+[project]
+lake_package_directory = "palomar/theorem1"
+
+[env_audit]
+# The library is audited, module by module, by the configuration at the repository root.
+enabled = false
+
+[comparator]
+# comparator.json and Challenge.lean of palomar/theorem1; nanoda and con-ron as Palomar runs them.
+# The package requires the library by `path = "../.."`, outside the directory the sandbox exposes;
+# the guard copies it into .lake/packages first (vendor-path-deps, lean-proof-guard 0.2.0).
+external_kernels = ["nanoda", "con-ron"]
+
+[kernel_check]
+# The root configuration replays the whole library through the kernel, and the comparator above
+# replays Solution through Lean's kernel, nanoda and con-ron, so a second lake check is not needed.
+enabled = false

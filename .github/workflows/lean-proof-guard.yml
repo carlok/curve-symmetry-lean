@@ -6,8 +6,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "41 5 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -19,6 +17,6 @@ concurrency:
 
 jobs:
   guard:
-    uses: carlok/lean-proof-guard/.github/workflows/guard.yml@b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
+    uses: carlok/lean-proof-guard/.github/workflows/guard.yml@d2fff48b4596966544f686c52b9e8d2371d91133
     with:
-      guard_ref: b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
+      guard_ref: d2fff48b4596966544f686c52b9e8d2371d91133
