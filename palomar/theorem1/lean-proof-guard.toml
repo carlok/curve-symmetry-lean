@@ -1,6 +1,6 @@
 # Configuration of the lean-proof-guard checks for the Palomar package palomar/theorem1, run by
 # .github/workflows/lean-proof-guard-palomar.yml. Every key and default:
-# https://github.com/carlok/lean-proof-guard/blob/d2fff48b4596966544f686c52b9e8d2371d91133/examples/lean-proof-guard.toml
+# https://github.com/carlok/lean-proof-guard/blob/af38394eef09cc3bf1eb55ad782e972acc95ff67/examples/lean-proof-guard.toml
 
 [project]
 lake_package_directory = "palomar/theorem1"

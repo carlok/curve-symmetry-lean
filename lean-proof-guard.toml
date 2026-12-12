@@ -3,7 +3,7 @@
 # palomar/theorem1 has its own configuration and workflow (lean-proof-guard-palomar.yml), for its
 # pinned statements.
 # Every key and default:
-# https://github.com/carlok/lean-proof-guard/blob/d2fff48b4596966544f686c52b9e8d2371d91133/examples/lean-proof-guard.toml
+# https://github.com/carlok/lean-proof-guard/blob/af38394eef09cc3bf1eb55ad782e972acc95ff67/examples/lean-proof-guard.toml
 
 [env_audit]
 # CurveSymmetry imports the whole library.
@@ -46,5 +46,5 @@ enabled = false
 
 [kernel_check]
 # Mathlib is a dependency, so this runs after a merge (the push to main) and on manual runs, with
-# --paranoid ("auto"), and only when a Lean file, a lakefile, the toolchain or the manifest changed.
+# Lean's default kernel (--paranoid does not fit a hosted runner), and only when a Lean file, a lakefile, the toolchain or the manifest changed.
 # The default target is CurveSymmetry, the whole library.
