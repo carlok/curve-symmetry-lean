@@ -1,5 +1,9 @@
-import PaperBounds
-import Mathlib.Algebra.MvPolynomial.PDeriv
+module
+
+public import PaperBounds
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+
+@[expose] public section
 
 namespace CurveSymmetry
 

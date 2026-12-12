@@ -1,4 +1,8 @@
-import Sharpness
+module
+
+public import Sharpness
+
+@[expose] public section
 
 namespace CurveSymmetry
 

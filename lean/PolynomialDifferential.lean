@@ -1,5 +1,9 @@
-import HomogeneousDifferential
-import Mathlib.Analysis.Calculus.FDeriv.Pi
+module
+
+public import HomogeneousDifferential
+public import Mathlib.Analysis.Calculus.FDeriv.Pi
+
+@[expose] public section
 
 namespace CurveSymmetry
 

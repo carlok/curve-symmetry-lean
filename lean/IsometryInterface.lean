@@ -1,6 +1,10 @@
-import ExtremalClassification
-import Mathlib.Analysis.Complex.Isometry
-import Mathlib.Analysis.Normed.Affine.MazurUlam
+module
+
+public import ExtremalClassification
+public import Mathlib.Analysis.Complex.Isometry
+public import Mathlib.Analysis.Normed.Affine.MazurUlam
+
+@[expose] public section
 
 namespace CurveSymmetry
 

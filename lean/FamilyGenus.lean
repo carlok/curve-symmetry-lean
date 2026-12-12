@@ -1,5 +1,9 @@
-import FunctionFieldGenus
-import HolomorphicSpan
+module
+
+public import FunctionFieldGenus
+public import HolomorphicSpan
+
+@[expose] public section
 
 /-!
 # The family's genus at the intrinsic reading (R01b)

@@ -1,4 +1,8 @@
-import PaperBounds
+module
+
+public import PaperBounds
+
+@[expose] public section
 
 namespace CurveSymmetry
 

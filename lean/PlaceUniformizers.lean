@@ -1,4 +1,8 @@
-import PlaceDifferentials
+module
+
+public import PlaceDifferentials
+
+@[expose] public section
 
 /-!
 # A uniformizer at an unramified point place (G09a-2e)

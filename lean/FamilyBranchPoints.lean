@@ -1,5 +1,9 @@
-import QuadraticInfinity
-import Mathlib.Topology.Compactification.OnePoint.Basic
+module
+
+public import QuadraticInfinity
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+
+@[expose] public section
 
 /-!
 # Branch points of the double cover (G08)

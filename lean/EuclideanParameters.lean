@@ -1,4 +1,8 @@
-import Reflection
+module
+
+public import Reflection
+
+@[expose] public section
 
 namespace CurveSymmetry
 

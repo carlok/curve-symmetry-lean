@@ -1,4 +1,8 @@
-import FamilyFunctionField
+module
+
+public import FamilyFunctionField
+
+@[expose] public section
 
 /-!
 # Integral closure of `ℂ[t]` in a quadratic extension (G07b-1)

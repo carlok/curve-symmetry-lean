@@ -1,5 +1,9 @@
-import KummerLocal
-import QuarticComparison
+module
+
+public import KummerLocal
+public import QuarticComparison
+
+@[expose] public section
 
 /-!
 # Places of the Kummer field over the affine line (R01c-2b)

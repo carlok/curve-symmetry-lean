@@ -1,4 +1,8 @@
-import AffineZariskiTopology
+module
+
+public import AffineZariskiTopology
+
+@[expose] public section
 
 namespace CurveSymmetry
 

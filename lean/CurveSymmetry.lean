@@ -1,110 +1,114 @@
-import RotationSupport
-import Irreducibility
-import RealLocus
-import Elimination
-import GeometricRotation
-import RotationGroup
-import Translation
-import EuclideanCenter
-import ChangeCenter
-import DirectBound
-import Reflection
-import EuclideanParameters
-import ReflectionBound
-import FamilyQuadratic
-import Blowup
-import FamilyIrreducibility
-import FamilyRealLocus
-import FamilyRotations
-import Fermat
-import Sharpness
-import RealEquation
-import EqualityForm
-import Normalization
-import ExtremalClassification
-import IsometryInterface
-import CartesianCoordinates
-import CartesianReal
-import CartesianDescent
-import DirectIsometries
-import PaperBounds
-import FamilySingularities
-import FamilyCharts
-import FamilyTransport
-import SphereGeometry
-import FamilyProjective
-import MobiusPair
-import FamilyMobiusPullback
-import FamilyBidegree
-import FamilyGlobalTransport
-import HomogeneousDifferential
-import PolynomialDifferential
-import HomogeneousCharts
-import FamilyGlobalSingularities
-import AffineClosure
-import ProjectiveBoundary
-import MixedCornerClosure
-import ReciprocalCornerClosure
-import OtherMixedCornerClosure
-import AffineChartImages
-import ProjectiveChartMaps
-import AffineZariskiTopology
-import PolynomialZariskiMaps
-import CoordinateExchange
-import InversionDenominators
-import InversionContinuity
-import SimultaneousInversion
-import ProjectiveClosureGluing
-import ProjectiveAtlasTopology
-import ProjectiveAtlasClosure
-import ProjectiveAtlasOpenCover
-import ProjectiveAffineEmbedding
-import ProjectiveAtlasEmbeddings
-import ProjectiveAtlasUniqueness
-import ProjectiveCurveIrreducibility
-import FamilySphereDilation
-import FamilySphereInversion
-import FamilySphereClassification
-import PaperFamilyGeometry
-import FamilyAmbientGroup
-import FamilyDihedral
-import FamilyEuclidean
-import FamilyAlgebraic
-import FamilyParameterArc
-import FamilyCircleSections
-import BinaryTangentDirections
-import QuinticExample
-import OrdinaryMultiplePoints
-import IsometrySign
-import RadialAntiForm
-import FamilyFunctionField
-import QuadraticIntegralClosure
-import QuadraticDedekind
-import QuadraticRing
-import DedekindPlaces
-import QuadraticPlaces
-import QuadraticInfinity
-import FamilyBranchPoints
-import QuadraticDifferentials
-import LocalDifferentials
-import PlaceDifferentials
-import PlaceUniformizers
-import InfinityDifferentials
-import HolomorphicDifferentials
-import InfinityRegularity
-import HolomorphicSpace
-import HolomorphicBasis
-import HolomorphicSpan
-import FunctionFieldGenus
-import FamilyGenus
-import KummerField
-import FermatHolomorphic
-import QuarticComparison
-import KummerLocal
-import KummerPlaces
-import FermatInfinity
-import FermatSplit
-import FermatGenus
-import PaperRemarks
+module
+
+public import RotationSupport
+public import Irreducibility
+public import RealLocus
+public import Elimination
+public import GeometricRotation
+public import RotationGroup
+public import Translation
+public import EuclideanCenter
+public import ChangeCenter
+public import DirectBound
+public import Reflection
+public import EuclideanParameters
+public import ReflectionBound
+public import FamilyQuadratic
+public import Blowup
+public import FamilyIrreducibility
+public import FamilyRealLocus
+public import FamilyRotations
+public import Fermat
+public import Sharpness
+public import RealEquation
+public import EqualityForm
+public import Normalization
+public import ExtremalClassification
+public import IsometryInterface
+public import CartesianCoordinates
+public import CartesianReal
+public import CartesianDescent
+public import DirectIsometries
+public import PaperBounds
+public import FamilySingularities
+public import FamilyCharts
+public import FamilyTransport
+public import SphereGeometry
+public import FamilyProjective
+public import MobiusPair
+public import FamilyMobiusPullback
+public import FamilyBidegree
+public import FamilyGlobalTransport
+public import HomogeneousDifferential
+public import PolynomialDifferential
+public import HomogeneousCharts
+public import FamilyGlobalSingularities
+public import AffineClosure
+public import ProjectiveBoundary
+public import MixedCornerClosure
+public import ReciprocalCornerClosure
+public import OtherMixedCornerClosure
+public import AffineChartImages
+public import ProjectiveChartMaps
+public import AffineZariskiTopology
+public import PolynomialZariskiMaps
+public import CoordinateExchange
+public import InversionDenominators
+public import InversionContinuity
+public import SimultaneousInversion
+public import ProjectiveClosureGluing
+public import ProjectiveAtlasTopology
+public import ProjectiveAtlasClosure
+public import ProjectiveAtlasOpenCover
+public import ProjectiveAffineEmbedding
+public import ProjectiveAtlasEmbeddings
+public import ProjectiveAtlasUniqueness
+public import ProjectiveCurveIrreducibility
+public import FamilySphereDilation
+public import FamilySphereInversion
+public import FamilySphereClassification
+public import PaperFamilyGeometry
+public import FamilyAmbientGroup
+public import FamilyDihedral
+public import FamilyEuclidean
+public import FamilyAlgebraic
+public import FamilyParameterArc
+public import FamilyCircleSections
+public import BinaryTangentDirections
+public import QuinticExample
+public import OrdinaryMultiplePoints
+public import IsometrySign
+public import RadialAntiForm
+public import FamilyFunctionField
+public import QuadraticIntegralClosure
+public import QuadraticDedekind
+public import QuadraticRing
+public import DedekindPlaces
+public import QuadraticPlaces
+public import QuadraticInfinity
+public import FamilyBranchPoints
+public import QuadraticDifferentials
+public import LocalDifferentials
+public import PlaceDifferentials
+public import PlaceUniformizers
+public import InfinityDifferentials
+public import HolomorphicDifferentials
+public import InfinityRegularity
+public import HolomorphicSpace
+public import HolomorphicBasis
+public import HolomorphicSpan
+public import FunctionFieldGenus
+public import FamilyGenus
+public import KummerField
+public import FermatHolomorphic
+public import QuarticComparison
+public import KummerLocal
+public import KummerPlaces
+public import FermatInfinity
+public import FermatSplit
+public import FermatGenus
+public import PaperRemarks
+
+@[expose] public section
 
 /-! Aggregate import for the complete proof library. No statement-only Challenge import. -/

@@ -1,6 +1,10 @@
-import AffineClosure
-import FamilyCharts
-import Mathlib.RingTheory.Spectrum.Prime.Jacobson
+module
+
+public import AffineClosure
+public import FamilyCharts
+public import Mathlib.RingTheory.Spectrum.Prime.Jacobson
+
+@[expose] public section
 
 namespace CurveSymmetry
 

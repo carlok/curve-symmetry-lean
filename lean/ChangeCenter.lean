@@ -1,4 +1,8 @@
-import EuclideanCenter
+module
+
+public import EuclideanCenter
+
+@[expose] public section
 
 namespace CurveSymmetry
 

@@ -1,5 +1,9 @@
-import FamilyMobiusPullback
-import FamilyTransport
+module
+
+public import FamilyMobiusPullback
+public import FamilyTransport
+
+@[expose] public section
 
 namespace CurveSymmetry
 

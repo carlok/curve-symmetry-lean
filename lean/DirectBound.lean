@@ -1,4 +1,8 @@
-import ChangeCenter
+module
+
+public import ChangeCenter
+
+@[expose] public section
 
 namespace CurveSymmetry
 

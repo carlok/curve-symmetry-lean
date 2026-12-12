@@ -1,4 +1,8 @@
-import FamilyRotations
+module
+
+public import FamilyRotations
+
+@[expose] public section
 
 namespace CurveSymmetry
 

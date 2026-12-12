@@ -1,6 +1,10 @@
-import FamilySingularities
-import Mathlib.FieldTheory.Separable
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import FamilySingularities
+public import Mathlib.FieldTheory.Separable
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+
+@[expose] public section
 
 namespace CurveSymmetry
 

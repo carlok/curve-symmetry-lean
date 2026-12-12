@@ -1,6 +1,10 @@
-import ProjectiveAtlasOpenCover
-import SimultaneousInversion
-import CoordinateExchange
+module
+
+public import ProjectiveAtlasOpenCover
+public import SimultaneousInversion
+public import CoordinateExchange
+
+@[expose] public section
 
 namespace CurveSymmetry
 

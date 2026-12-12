@@ -1,4 +1,8 @@
-import FamilyProjective
+module
+
+public import FamilyProjective
+
+@[expose] public section
 
 namespace CurveSymmetry
 

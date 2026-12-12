@@ -1,4 +1,8 @@
-import FamilyQuadratic
+module
+
+public import FamilyQuadratic
+
+@[expose] public section
 
 namespace CurveSymmetry
 

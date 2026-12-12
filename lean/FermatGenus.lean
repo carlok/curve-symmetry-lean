@@ -1,4 +1,8 @@
-import FermatSplit
+module
+
+public import FermatSplit
+
+@[expose] public section
 
 /-!
 # The quartic has genus three (R01e-3)

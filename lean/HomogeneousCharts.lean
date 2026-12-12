@@ -1,5 +1,9 @@
-import PolynomialDifferential
-import Mathlib.Analysis.Calculus.FDeriv.Analytic
+module
+
+public import PolynomialDifferential
+public import Mathlib.Analysis.Calculus.FDeriv.Analytic
+
+@[expose] public section
 
 namespace CurveSymmetry
 

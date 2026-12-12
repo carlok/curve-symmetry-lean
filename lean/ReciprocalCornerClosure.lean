@@ -1,4 +1,8 @@
-import MixedCornerClosure
+module
+
+public import MixedCornerClosure
+
+@[expose] public section
 
 namespace CurveSymmetry
 

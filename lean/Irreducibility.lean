@@ -1,7 +1,11 @@
-import RotationSupport
-import Mathlib.Analysis.Complex.Polynomial.Basic
-import Mathlib.Algebra.MvPolynomial.Nilpotent
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+module
+
+public import RotationSupport
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Algebra.MvPolynomial.Nilpotent
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+
+@[expose] public section
 
 namespace CurveSymmetry
 

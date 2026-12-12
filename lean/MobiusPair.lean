@@ -1,4 +1,8 @@
-import SphereGeometry
+module
+
+public import SphereGeometry
+
+@[expose] public section
 
 namespace CurveSymmetry
 

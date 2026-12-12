@@ -1,4 +1,8 @@
-import IsometryInterface
+module
+
+public import IsometryInterface
+
+@[expose] public section
 
 namespace CurveSymmetry
 

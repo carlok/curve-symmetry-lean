@@ -1,4 +1,8 @@
-import FamilyRealLocus
+module
+
+public import FamilyRealLocus
+
+@[expose] public section
 
 namespace CurveSymmetry
 

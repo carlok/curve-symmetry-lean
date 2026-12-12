@@ -1,4 +1,8 @@
-import FamilySphereClassification
+module
+
+public import FamilySphereClassification
+
+@[expose] public section
 
 namespace CurveSymmetry
 
@@ -37,11 +41,11 @@ theorem mem_familyAmbientGroup_iff (m : ℕ) (α : ℂ) (f : Equiv.Perm Sphere) 
   · rintro ⟨⟨g, hg⟩, hf⟩
     exact ⟨⟨g, Equiv.ext hg⟩, hf⟩
 
-private def dilationMatrix (c : ℂ) (hc : c ≠ 0) : MobiusMatrix :=
+def dilationMatrix (c : ℂ) (hc : c ≠ 0) : MobiusMatrix :=
   Matrix.GeneralLinearGroup.mkOfDetNeZero !![c, 0; 0, 1]
     (by simpa [Matrix.det_fin_two] using hc)
 
-private def inversionMatrix (c : ℂ) (hc : c ≠ 0) : MobiusMatrix :=
+def inversionMatrix (c : ℂ) (hc : c ≠ 0) : MobiusMatrix :=
   Matrix.GeneralLinearGroup.mkOfDetNeZero !![0, c; 1, 0]
     (by simpa [Matrix.det_fin_two] using hc)
 

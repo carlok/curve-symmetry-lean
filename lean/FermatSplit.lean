@@ -1,4 +1,8 @@
-import FermatInfinity
+module
+
+public import FermatInfinity
+
+@[expose] public section
 
 /-!
 # Holomorphic differentials of the quartic split into four pieces (R01e-2)

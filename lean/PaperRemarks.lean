@@ -1,4 +1,8 @@
-import FermatGenus
+module
+
+public import FermatGenus
+
+@[expose] public section
 
 /-!
 # Paper-facing statements for Lemma 4's genus and Remark 5 (R01)

@@ -1,4 +1,8 @@
-import QuadraticDedekind
+module
+
+public import QuadraticDedekind
+
+@[expose] public section
 
 /-!
 # The affine double-cover ring and its maximal ideals (G07b-2b)

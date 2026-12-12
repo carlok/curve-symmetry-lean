@@ -1,5 +1,9 @@
-import FamilyEuclidean
-import Mathlib.RingTheory.RootsOfUnity.Complex
+module
+
+public import FamilyEuclidean
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+
+@[expose] public section
 
 namespace CurveSymmetry
 set_option autoImplicit false

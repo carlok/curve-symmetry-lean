@@ -1,5 +1,9 @@
-import Elimination
-import Mathlib.RingTheory.RootsOfUnity.Complex
+module
+
+public import Elimination
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+
+@[expose] public section
 
 namespace CurveSymmetry
 

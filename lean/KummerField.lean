@@ -1,6 +1,10 @@
-import QuadraticDifferentials
-import Fermat
-import Mathlib.RingTheory.Polynomial.GaussLemma
+module
+
+public import QuadraticDifferentials
+public import Fermat
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+
+@[expose] public section
 
 /-!
 # Kummer covers `yⁿ = f(x)` (R01c-1)

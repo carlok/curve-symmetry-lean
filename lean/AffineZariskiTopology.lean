@@ -1,4 +1,8 @@
-import AffineClosure
+module
+
+public import AffineClosure
+
+@[expose] public section
 
 namespace CurveSymmetry
 

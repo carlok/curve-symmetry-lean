@@ -1,7 +1,11 @@
-import FermatHolomorphic
-import FamilyGenus
-import PaperBounds
-import Sharpness
+module
+
+public import FermatHolomorphic
+public import FamilyGenus
+public import PaperBounds
+public import Sharpness
+
+@[expose] public section
 
 /-!
 # The quartic is not similar to an `m = 2` family curve (R01f)

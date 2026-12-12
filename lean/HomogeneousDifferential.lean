@@ -1,7 +1,11 @@
-import FamilyGlobalTransport
-import Mathlib.Analysis.Calculus.FDeriv.Equiv
-import Mathlib.Analysis.Calculus.FDeriv.Mul
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+module
+
+public import FamilyGlobalTransport
+public import Mathlib.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+
+@[expose] public section
 
 namespace CurveSymmetry
 

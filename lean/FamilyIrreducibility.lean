@@ -1,4 +1,8 @@
-import Blowup
+module
+
+public import Blowup
+
+@[expose] public section
 
 namespace CurveSymmetry
 

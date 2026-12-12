@@ -1,5 +1,9 @@
-import FamilySphereClassification
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+module
+
+public import FamilySphereClassification
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+
+@[expose] public section
 
 namespace CurveSymmetry
 set_option autoImplicit false

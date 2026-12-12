@@ -1,4 +1,8 @@
-import CartesianReal
+module
+
+public import CartesianReal
+
+@[expose] public section
 
 namespace CurveSymmetry
 

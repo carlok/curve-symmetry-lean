@@ -1,4 +1,8 @@
-import CartesianCoordinates
+module
+
+public import CartesianCoordinates
+
+@[expose] public section
 
 namespace CurveSymmetry
 

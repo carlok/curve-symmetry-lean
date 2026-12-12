@@ -1,5 +1,9 @@
-import RotationGroup
-import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+module
+
+public import RotationGroup
+public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
+
+@[expose] public section
 
 namespace CurveSymmetry
 

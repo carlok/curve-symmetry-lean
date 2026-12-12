@@ -1,4 +1,8 @@
-import FamilyCharts
+module
+
+public import FamilyCharts
+
+@[expose] public section
 
 namespace CurveSymmetry
 

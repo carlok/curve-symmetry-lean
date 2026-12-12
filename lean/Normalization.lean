@@ -1,4 +1,8 @@
-import EqualityForm
+module
+
+public import EqualityForm
+
+@[expose] public section
 
 namespace CurveSymmetry
 

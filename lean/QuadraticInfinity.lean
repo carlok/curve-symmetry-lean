@@ -1,4 +1,8 @@
-import QuadraticPlaces
+module
+
+public import QuadraticPlaces
+
+@[expose] public section
 
 /-!
 # The place over `t = ∞` and the full place classification (G07b-3)

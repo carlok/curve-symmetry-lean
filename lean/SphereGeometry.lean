@@ -1,5 +1,9 @@
-import PaperBounds
-import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+module
+
+public import PaperBounds
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+
+@[expose] public section
 
 namespace CurveSymmetry
 

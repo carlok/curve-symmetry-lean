@@ -1,4 +1,8 @@
-import InversionDenominators
+module
+
+public import InversionDenominators
+
+@[expose] public section
 
 namespace CurveSymmetry
 

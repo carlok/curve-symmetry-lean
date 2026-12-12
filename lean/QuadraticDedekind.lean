@@ -1,4 +1,8 @@
-import QuadraticIntegralClosure
+module
+
+public import QuadraticIntegralClosure
+
+@[expose] public section
 
 /-!
 # The integral closure of the double cover is a Dedekind domain (G07b-2a)

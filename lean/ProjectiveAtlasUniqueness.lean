@@ -1,4 +1,8 @@
-import ProjectiveAtlasEmbeddings
+module
+
+public import ProjectiveAtlasEmbeddings
+
+@[expose] public section
 
 namespace CurveSymmetry
 

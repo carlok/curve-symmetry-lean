@@ -1,5 +1,9 @@
-import HolomorphicBasis
-import Mathlib.RingTheory.Spectrum.Maximal.Localization
+module
+
+public import HolomorphicBasis
+public import Mathlib.RingTheory.Spectrum.Maximal.Localization
+
+@[expose] public section
 
 /-!
 # Holomorphic differentials are spanned by `tⁱ·dt/w`; genus `m` (G09b-3d)

@@ -1,4 +1,8 @@
-import Fermat
+module
+
+public import Fermat
+
+@[expose] public section
 
 namespace CurveSymmetry
 

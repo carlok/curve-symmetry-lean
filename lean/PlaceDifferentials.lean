@@ -1,6 +1,10 @@
-import QuadraticPlaces
-import QuadraticDifferentials
-import LocalDifferentials
+module
+
+public import QuadraticPlaces
+public import QuadraticDifferentials
+public import LocalDifferentials
+
+@[expose] public section
 
 /-!
 # Differentials at a point place of the double cover (G09a-2b)
