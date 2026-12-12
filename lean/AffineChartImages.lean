@@ -1,4 +1,8 @@
-import ReciprocalCornerClosure
+module
+
+public import ReciprocalCornerClosure
+
+@[expose] public section
 
 namespace CurveSymmetry
 

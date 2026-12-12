@@ -1,5 +1,9 @@
-import FamilyAmbientGroup
-import Mathlib.RingTheory.Algebraic.Integral
+module
+
+public import FamilyAmbientGroup
+public import Mathlib.RingTheory.Algebraic.Integral
+
+@[expose] public section
 
 namespace CurveSymmetry
 set_option autoImplicit false

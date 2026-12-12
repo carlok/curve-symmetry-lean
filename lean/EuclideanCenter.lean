@@ -1,4 +1,8 @@
-import Translation
+module
+
+public import Translation
+
+@[expose] public section
 
 namespace CurveSymmetry
 

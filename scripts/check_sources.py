@@ -80,13 +80,17 @@ def main():
     require(len(config['lean_lib']) == 1, 'Unexpected proof libraries')
     roots = config['lean_lib'][0]['roots']
     require(len(roots) == len(set(roots)) and set(roots) == set(files), 'Lake roots omit/duplicate sources')
-    imports = re.findall(r'^import (\w+)$', files['CurveSymmetry'].read_text(), re.M)
+    # Every source is a Lean module, so that `module` files elsewhere can import it.
+    for name, path in files.items():
+        require(code_only(path.read_text()).lstrip().startswith('module\n'), f'Not a module: {name}')
+    import_line = r'^(?:public )?import (\w+)$'
+    imports = re.findall(import_line, files['CurveSymmetry'].read_text(), re.M)
     require(len(imports) == len(set(imports)) and set(imports) == set(files) - {'CurveSymmetry'},
             'Aggregate imports omit/duplicate sources')
     seen = set()
     for module in imports:
         source = code_only(files[module].read_text())
-        for dep in re.findall(r'^import (\w+)$', source, re.M):
+        for dep in re.findall(import_line, source, re.M):
             require(dep not in files or dep in seen, f'Local build order fails: {module} imports {dep}')
         seen.add(module)
         require(not re.search(r'\b(sorry|admit|axiom|native_decide|sorryAx)\b', source),

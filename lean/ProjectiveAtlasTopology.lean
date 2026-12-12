@@ -1,5 +1,9 @@
-import ProjectiveClosureGluing
-import Mathlib.Topology.Constructions
+module
+
+public import ProjectiveClosureGluing
+public import Mathlib.Topology.Constructions
+
+@[expose] public section
 
 namespace CurveSymmetry
 

@@ -1,4 +1,8 @@
-import KummerPlaces
+module
+
+public import KummerPlaces
+
+@[expose] public section
 
 /-!
 # The quartic's chart at infinity (R01e-1)

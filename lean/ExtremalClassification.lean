@@ -1,4 +1,8 @@
-import Normalization
+module
+
+public import Normalization
+
+@[expose] public section
 
 namespace CurveSymmetry
 

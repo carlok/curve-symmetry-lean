@@ -1,7 +1,11 @@
-import LocalDifferentials
-import Mathlib.Basic.Complex.Basic
-import Mathlib.RingTheory.Valuation.ValuationSubring
-import Mathlib.LinearAlgebra.Dimension.Finrank
+module
+
+public import LocalDifferentials
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+
+@[expose] public section
 
 /-!
 # The genus of a field over `ℂ`, without a chosen model (R01a)

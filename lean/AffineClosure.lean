@@ -1,7 +1,11 @@
-import FamilyRealLocus
-import Elimination
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.RingTheory.Spectrum.Prime.Topology
+module
+
+public import FamilyRealLocus
+public import Elimination
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+
+@[expose] public section
 
 namespace CurveSymmetry
 

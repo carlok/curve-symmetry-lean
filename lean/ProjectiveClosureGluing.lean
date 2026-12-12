@@ -1,7 +1,11 @@
-import AffineChartImages
-import OtherMixedCornerClosure
-import AffineZariskiTopology
-import ProjectiveChartMaps
+module
+
+public import AffineChartImages
+public import OtherMixedCornerClosure
+public import AffineZariskiTopology
+public import ProjectiveChartMaps
+
+@[expose] public section
 
 namespace CurveSymmetry
 

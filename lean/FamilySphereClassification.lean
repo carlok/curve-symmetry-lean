@@ -1,6 +1,10 @@
-import FamilySphereDilation
-import FamilySphereInversion
-import FamilyGlobalSingularities
+module
+
+public import FamilySphereDilation
+public import FamilySphereInversion
+public import FamilyGlobalSingularities
+
+@[expose] public section
 
 namespace CurveSymmetry
 

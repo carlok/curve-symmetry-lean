@@ -1,4 +1,8 @@
-import EuclideanParameters
+module
+
+public import EuclideanParameters
+
+@[expose] public section
 
 namespace CurveSymmetry
 

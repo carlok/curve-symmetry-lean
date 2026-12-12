@@ -1,8 +1,12 @@
-import Mathlib.RingTheory.Kaehler.Basic
-import Mathlib.RingTheory.Nakayama
-import Mathlib.RingTheory.LocalRing.Module
-import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
-import Mathlib.RingTheory.Etale.Kaehler
+module
+
+public import Mathlib.RingTheory.Kaehler.Basic
+public import Mathlib.RingTheory.Nakayama
+public import Mathlib.RingTheory.LocalRing.Module
+public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
+public import Mathlib.RingTheory.Etale.Kaehler
+
+@[expose] public section
 
 /-!
 # Differentials of a local ring with principal maximal ideal (G09a-2a)

@@ -1,5 +1,9 @@
-import HolomorphicDifferentials
-import InfinityDifferentials
+module
+
+public import HolomorphicDifferentials
+public import InfinityDifferentials
+
+@[expose] public section
 
 /-!
 # Regularity of a differential at the place over `t = ∞` (G09b-2)

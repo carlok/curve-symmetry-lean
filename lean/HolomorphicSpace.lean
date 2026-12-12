@@ -1,4 +1,8 @@
-import InfinityRegularity
+module
+
+public import InfinityRegularity
+
+@[expose] public section
 
 /-!
 # The space of holomorphic differentials of the family (G09b-3b)

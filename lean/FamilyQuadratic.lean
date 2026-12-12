@@ -1,6 +1,10 @@
-import ReflectionBound
-import Mathlib.RingTheory.Polynomial.Eisenstein.Criterion
-import Mathlib.Algebra.Polynomial.Reverse
+module
+
+public import ReflectionBound
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Criterion
+public import Mathlib.Algebra.Polynomial.Reverse
+
+@[expose] public section
 
 namespace CurveSymmetry
 

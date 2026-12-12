@@ -1,4 +1,8 @@
-import RealEquation
+module
+
+public import RealEquation
+
+@[expose] public section
 
 namespace CurveSymmetry
 

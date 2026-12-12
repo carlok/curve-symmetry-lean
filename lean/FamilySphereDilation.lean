@@ -1,5 +1,9 @@
-import FamilyTransport
-import MobiusPair
+module
+
+public import FamilyTransport
+public import MobiusPair
+
+@[expose] public section
 
 namespace CurveSymmetry
 

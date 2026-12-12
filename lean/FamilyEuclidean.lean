@@ -1,5 +1,9 @@
-import FamilySphereClassification
-import IsometryInterface
+module
+
+public import FamilySphereClassification
+public import IsometryInterface
+
+@[expose] public section
 
 namespace CurveSymmetry
 set_option autoImplicit false

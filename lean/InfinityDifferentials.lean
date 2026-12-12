@@ -1,6 +1,10 @@
-import QuadraticInfinity
-import PlaceDifferentials
-import PlaceUniformizers
+module
+
+public import QuadraticInfinity
+public import PlaceDifferentials
+public import PlaceUniformizers
+
+@[expose] public section
 
 /-!
 # Differentials at the place over `t = ∞` (G09a-2d)

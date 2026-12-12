@@ -1,8 +1,12 @@
-import KummerField
-import PlaceUniformizers
-import Mathlib.RingTheory.DedekindDomain.Dvr
-import Mathlib.RingTheory.DiscreteValuationRing.TFAE
-import Mathlib.RingTheory.RootsOfUnity.Complex
+module
+
+public import KummerField
+public import PlaceUniformizers
+public import Mathlib.RingTheory.DedekindDomain.Dvr
+public import Mathlib.RingTheory.DiscreteValuationRing.TFAE
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+
+@[expose] public section
 
 /-!
 # The local rings of the Kummer cover `yⁿ = f` (R01c-2a)

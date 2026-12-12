@@ -1,7 +1,11 @@
-import Mathlib.RingTheory.DedekindDomain.Dvr
-import Mathlib.RingTheory.Valuation.ValuationSubring
-import Mathlib.RingTheory.Localization.AsSubring
-import Mathlib.RingTheory.DiscreteValuationRing.TFAE
+module
+
+public import Mathlib.RingTheory.DedekindDomain.Dvr
+public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.RingTheory.Localization.AsSubring
+public import Mathlib.RingTheory.DiscreteValuationRing.TFAE
+
+@[expose] public section
 
 /-!
 # Valuation subrings over a Dedekind domain (G07b-2c, generic part)

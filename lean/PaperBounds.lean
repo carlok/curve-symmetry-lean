@@ -1,5 +1,9 @@
-import DirectIsometries
-import Mathlib.Analysis.Complex.OperatorNorm
+module
+
+public import DirectIsometries
+public import Mathlib.Analysis.Complex.OperatorNorm
+
+@[expose] public section
 
 namespace CurveSymmetry
 

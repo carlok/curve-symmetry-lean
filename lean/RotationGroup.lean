@@ -1,4 +1,8 @@
-import GeometricRotation
+module
+
+public import GeometricRotation
+
+@[expose] public section
 
 namespace CurveSymmetry
 

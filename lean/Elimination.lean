@@ -1,6 +1,10 @@
-import RealLocus
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.Algebra.Polynomial.FieldDivision
+module
+
+public import RealLocus
+public import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.Algebra.Polynomial.FieldDivision
+
+@[expose] public section
 
 namespace CurveSymmetry
 

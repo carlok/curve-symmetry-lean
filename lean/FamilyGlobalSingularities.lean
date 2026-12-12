@@ -1,5 +1,9 @@
-import HomogeneousCharts
-import MobiusPair
+module
+
+public import HomogeneousCharts
+public import MobiusPair
+
+@[expose] public section
 
 namespace CurveSymmetry
 

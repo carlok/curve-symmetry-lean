@@ -1,4 +1,8 @@
-import CartesianDescent
+module
+
+public import CartesianDescent
+
+@[expose] public section
 
 namespace CurveSymmetry
 

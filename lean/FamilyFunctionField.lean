@@ -1,7 +1,11 @@
-import FamilyCharts
-import Mathlib.RingTheory.AdjoinRoot
-import Mathlib.FieldTheory.RatFunc.Basic
-import Mathlib.Algebra.Polynomial.SpecificDegree
+module
+
+public import FamilyCharts
+public import Mathlib.RingTheory.AdjoinRoot
+public import Mathlib.FieldTheory.RatFunc.Basic
+public import Mathlib.Algebra.Polynomial.SpecificDegree
+
+@[expose] public section
 
 /-!
 # The function field of the extremal family as a double cover (G07a)

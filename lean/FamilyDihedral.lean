@@ -1,6 +1,10 @@
-import FamilyAmbientGroup
-import Mathlib.GroupTheory.SpecificGroups.Dihedral
-import Mathlib.RingTheory.RootsOfUnity.Complex
+module
+
+public import FamilyAmbientGroup
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+
+@[expose] public section
 
 namespace CurveSymmetry
 set_option autoImplicit false

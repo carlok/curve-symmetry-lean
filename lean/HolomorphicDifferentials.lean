@@ -1,4 +1,8 @@
-import PlaceUniformizers
+module
+
+public import PlaceUniformizers
+
+@[expose] public section
 
 /-!
 # Regularity of a differential at a point place (G09b-1)

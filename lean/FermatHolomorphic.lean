@@ -1,5 +1,9 @@
-import KummerField
-import FunctionFieldGenus
+module
+
+public import KummerField
+public import FunctionFieldGenus
+
+@[expose] public section
 
 /-!
 # Three holomorphic differentials on the quartic (R01d)

@@ -1,8 +1,12 @@
-import BinaryTangentDirections
-import FamilyGlobalSingularities
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.FieldTheory.KummerExtension
-import Mathlib.RingTheory.MvPolynomial.Ideal
+module
+
+public import BinaryTangentDirections
+public import FamilyGlobalSingularities
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.FieldTheory.KummerExtension
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+
+@[expose] public section
 
 namespace CurveSymmetry
 

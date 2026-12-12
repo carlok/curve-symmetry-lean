@@ -1,4 +1,8 @@
-import ProjectiveAtlasTopology
+module
+
+public import ProjectiveAtlasTopology
+
+@[expose] public section
 
 namespace CurveSymmetry
 

@@ -1,5 +1,9 @@
-import QuadraticRing
-import DedekindPlaces
+module
+
+public import QuadraticRing
+public import DedekindPlaces
+
+@[expose] public section
 
 /-!
 # Places of the double cover over the finite `t`-line (G07b-2c)

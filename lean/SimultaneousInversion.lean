@@ -1,5 +1,9 @@
-import InversionContinuity
-import ProjectiveChartMaps
+module
+
+public import InversionContinuity
+public import ProjectiveChartMaps
+
+@[expose] public section
 
 namespace CurveSymmetry
 

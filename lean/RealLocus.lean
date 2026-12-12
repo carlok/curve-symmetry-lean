@@ -1,4 +1,8 @@
-import Irreducibility
+module
+
+public import Irreducibility
+
+@[expose] public section
 
 namespace CurveSymmetry
 

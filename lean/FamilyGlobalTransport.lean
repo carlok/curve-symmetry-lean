@@ -1,4 +1,8 @@
-import FamilyBidegree
+module
+
+public import FamilyBidegree
+
+@[expose] public section
 
 namespace CurveSymmetry
 

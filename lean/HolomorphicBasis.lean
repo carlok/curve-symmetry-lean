@@ -1,4 +1,8 @@
-import HolomorphicSpace
+module
+
+public import HolomorphicSpace
+
+@[expose] public section
 
 /-!
 # The differentials `tⁱ·dt/w` (G09b-3c)

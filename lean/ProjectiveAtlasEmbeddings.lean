@@ -1,4 +1,8 @@
-import ProjectiveAffineEmbedding
+module
+
+public import ProjectiveAffineEmbedding
+
+@[expose] public section
 
 namespace CurveSymmetry
 
@@ -7,12 +11,12 @@ noncomputable section
 local instance : TopologicalSpace (Fin 2 → ℂ) := affineZariskiTopology
 local instance : TopologicalSpace (ProjectiveLine × ProjectiveLine) := projectiveAtlasTopology
 
-private def homogeneousSwap : (Fin 2 → ℂ) →ₗ[ℂ] (Fin 2 → ℂ) where
+def homogeneousSwap : (Fin 2 → ℂ) →ₗ[ℂ] (Fin 2 → ℂ) where
   toFun v := ![v 1, v 0]
   map_add' v w := by ext i; fin_cases i <;> rfl
   map_smul' c v := by ext i; fin_cases i <;> rfl
 
-private theorem homogeneousSwap_injective : Function.Injective homogeneousSwap := by
+theorem homogeneousSwap_injective : Function.Injective homogeneousSwap := by
   intro v w h
   have h0 := congrFun h 1
   have h1 := congrFun h 0

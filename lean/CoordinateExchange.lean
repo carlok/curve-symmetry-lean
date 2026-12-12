@@ -1,5 +1,9 @@
-import PolynomialZariskiMaps
-import ProjectiveChartMaps
+module
+
+public import PolynomialZariskiMaps
+public import ProjectiveChartMaps
+
+@[expose] public section
 
 namespace CurveSymmetry
 

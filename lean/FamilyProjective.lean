@@ -1,5 +1,9 @@
-import SphereGeometry
-import FamilyCharts
+module
+
+public import SphereGeometry
+public import FamilyCharts
+
+@[expose] public section
 
 namespace CurveSymmetry
 

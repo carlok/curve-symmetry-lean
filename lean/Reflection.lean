@@ -1,4 +1,8 @@
-import DirectBound
+module
+
+public import DirectBound
+
+@[expose] public section
 
 namespace CurveSymmetry
 

@@ -1,5 +1,9 @@
-import ProjectiveAtlasUniqueness
-import ProjectiveAtlasClosure
+module
+
+public import ProjectiveAtlasUniqueness
+public import ProjectiveAtlasClosure
+
+@[expose] public section
 
 namespace CurveSymmetry
 
