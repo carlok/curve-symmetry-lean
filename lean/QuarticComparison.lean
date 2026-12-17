@@ -230,6 +230,7 @@ lemma image_star_quartic (a b : ℂ) :
         rw [Set.image_image]
     _ = (fun z : ℂ => a * z + b) '' {z : ℂ | (z ^ 4).re = 1} := by rw [hstar]
 
+set_option linter.concreteInstances false in
 /-- With finitely many holomorphic differentials, the quartic has at least three. -/
 theorem quartic_three_le_genus [Module.Finite ℂ (holomorphicSpace K₄)] : 3 ≤ genus K₄ := by
   have hli : LinearIndependent ℂ

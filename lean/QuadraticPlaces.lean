@@ -42,7 +42,7 @@ lemma quadEval_ker_ne_bot (c d : ℂ) (hd : d ^ 2 = h.eval c) :
   rw [hb, Ideal.mem_bot] at hmem
   have hinj := AdjoinRoot.of.injective_of_degree_ne_zero (f := quadPoly h) (by
     rw [degree_eq_natDegree (quadPoly_monic h).ne_zero,
-      show (quadPoly h).natDegree = 2 from natDegree_X_pow_sub_C]
+      show (quadPoly h).natDegree = 2 from natDegree_X_pow_sub_C _]
     decide)
   exact X_sub_C_ne_zero c (hinj (hmem.trans (map_zero _).symm))
 

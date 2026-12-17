@@ -6,6 +6,10 @@ maps each statement to its Lean declarations.
 
 ## News
 
+- 2026-12-13: moved to Lean 4.36.0 and Mathlib `v4.36.0`. Only proofs changed, in 13
+  modules (renamed lemmas, an explicit argument, `Polynomial` now an `AddMonoidAlgebra`,
+  three `noncomputable` markers, and the new `concreteInstances` linter turned off for
+  two theorems whose hypotheses are deliberate); no statement changed.
 - 2026-10-16: moved to Lean 4.35.0 and Mathlib `v4.35.0`. Only proofs changed, in five
   modules (renamed lemmas, a stricter linter, and set braces the new parser reads
   differently); no theorem changed its meaning, and the axiom audit still covers 2,058

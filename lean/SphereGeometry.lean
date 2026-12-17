@@ -42,7 +42,7 @@ lemma mobius_infinity_formula (g : MobiusMatrix) :
   OnePoint.smul_infty_eq_ite g
 
 /-- Spherical closure has its ordinary topological meaning from the outset. -/
-def sphericalFamily (m : ℕ) (α : ℂ) : Set Sphere :=
+noncomputable def sphericalFamily (m : ℕ) (α : ℂ) : Set Sphere :=
   closure (((↑) : ℂ → Sphere) '' extremalCurve m α)
 
 lemma extremalCurve_isClosed (m : ℕ) (α : ℂ) : IsClosed (extremalCurve m α) := by

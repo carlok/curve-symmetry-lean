@@ -65,7 +65,7 @@ theorem kummerPoly_irreducible (hn : n ≠ 0) (hsq : Squarefree f) (hf : 0 < f.n
     Irreducible (kummerPoly n f) := by
   obtain ⟨c, hc⟩ := IsAlgClosed.exists_root f (natDegree_pos_iff_degree_pos.mp hf).ne'
   have hmonic := kummerPoly_monic n f hn
-  have hdeg : (kummerPoly n f).natDegree = n := natDegree_X_pow_sub_C
+  have hdeg : (kummerPoly n f).natDegree = n := natDegree_X_pow_sub_C _
   have hprime : (Ideal.span {X - C c} : Ideal ℂ[X]).IsPrime :=
     (Ideal.span_singleton_prime (X_sub_C_ne_zero c)).mpr (prime_X_sub_C c)
   apply irreducible_of_eisenstein_criterion hprime

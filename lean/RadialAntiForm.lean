@@ -21,7 +21,7 @@ lemma weightPolynomial_coeff (P : BPoly) (m k : ℕ) :
     (weightPolynomial P m).coeff k = P.coeff (exponent (k + m) k) := by
   classical
   simp only [weightPolynomial, Polynomial.finsetSum_coeff, Polynomial.coeff_monomial,
-    Finset.sum_ite_eq']
+    Finsupp.single_apply, Finset.sum_ite_eq']
   split_ifs with h
   · rfl
   · by_contra hc
@@ -31,7 +31,7 @@ lemma oppositeWeightPolynomial_coeff (P : BPoly) (m k : ℕ) :
     (oppositeWeightPolynomial P m).coeff k = P.coeff (exponent k (k + m)) := by
   classical
   simp only [oppositeWeightPolynomial, Polynomial.finsetSum_coeff, Polynomial.coeff_monomial,
-    Finset.sum_ite_eq']
+    Finsupp.single_apply, Finset.sum_ite_eq']
   split_ifs with h
   · rfl
   · by_contra hc

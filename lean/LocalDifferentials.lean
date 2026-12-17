@@ -41,8 +41,8 @@ theorem localKaehler_span_eq_top {u : A}
     Submodule.span A {KaehlerDifferential.D R A u} = ⊤ := by
   have humem : u ∈ IsLocalRing.maximalIdeal A := by
     rw [hu]; exact Ideal.mem_span_singleton_self u
-  refine eq_top_iff.mpr (Submodule.le_of_le_smul_of_le_jacobson_bot
-    (Module.finite_def.mp inferInstance) (IsLocalRing.maximalIdeal_le_jacobson ⊥) ?_)
+  refine eq_top_iff.mpr (Submodule.le_of_le_smul_of_le_jacobson
+    (Module.finite_def.mp inferInstance) (IsLocalRing.ringJacobson_eq_maximalIdeal A).ge ?_)
   have hspan : (⊤ : Submodule A Ω[A⁄R]) =
       Submodule.span A (Set.range (KaehlerDifferential.D R A)) :=
     (KaehlerDifferential.span_range_derivation R A).symm

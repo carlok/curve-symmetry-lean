@@ -78,12 +78,12 @@ lemma quadRing_exists_eq (x : QuadRing h) :
     have hmon := quadPoly_monic h
     have hne1 : quadPoly h ≠ 1 := by
       intro h1
-      have hd : (quadPoly h).natDegree = 2 := natDegree_X_pow_sub_C
+      have hd : (quadPoly h).natDegree = 2 := natDegree_X_pow_sub_C _
       rw [h1, natDegree_one] at hd
       omega
     have hle : (p %ₘ quadPoly h).natDegree ≤ 1 := by
       have hlt := natDegree_modByMonic_lt p hmon hne1
-      rw [show (quadPoly h).natDegree = 2 from natDegree_X_pow_sub_C] at hlt
+      rw [show (quadPoly h).natDegree = 2 from natDegree_X_pow_sub_C _] at hlt
       omega
     have hmk : AdjoinRoot.mk (quadPoly h) p = AdjoinRoot.mk (quadPoly h) (p %ₘ quadPoly h) := by
       rw [AdjoinRoot.mk_eq_mk]

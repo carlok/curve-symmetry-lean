@@ -48,7 +48,7 @@ lemma kummer_exists_sum {n : ℕ} {f : ℂ[X]} (hn : n ≠ 0) (r : KummerRing n 
   have hm := kummerPoly_monic n f hn
   have hdeg : (kummerPoly n f).natDegree = n := by
     show (X ^ n - C f).natDegree = n
-    exact natDegree_X_pow_sub_C
+    exact natDegree_X_pow_sub_C _
   have hne : kummerPoly n f ≠ 1 := fun h => hn (by rw [← hdeg, h, natDegree_one])
   have hmk : AdjoinRoot.mk (kummerPoly n f) g =
       AdjoinRoot.mk (kummerPoly n f) (g %ₘ kummerPoly n f) :=

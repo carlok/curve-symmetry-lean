@@ -281,17 +281,17 @@ lemma quartic_lin_eq_zero {a b c : ℂ}
       ← IsScalarTower.algebraMap_apply ℂ ℂ[X] K₄]
   rw [AdjoinRoot.mk_eq_zero] at hmk
   have hdeg : (C A + C B * X).natDegree < (kummerRat 4 fermatQuartic).natDegree := by
-    rw [show (kummerRat 4 fermatQuartic).natDegree = 4 from natDegree_X_pow_sub_C]
+    rw [show (kummerRat 4 fermatQuartic).natDegree = 4 from natDegree_X_pow_sub_C _]
     have := natDegree_linear_le (a := B) (b := A)
     rw [add_comm] at this
     omega
   have hzero := eq_zero_of_dvd_of_natDegree_lt hmk hdeg
-  have hA : A = 0 := by simpa using congrArg (coeff · 0) hzero
-  have hB : B = 0 := by simpa using congrArg (coeff · 1) hzero
+  have hA : A = 0 := by simpa using congrArg (fun p => p.coeff 0) hzero
+  have hB : B = 0 := by simpa using congrArg (fun p => p.coeff 1) hzero
   have hpoly : (C a + C b * X : ℂ[X]) = 0 :=
     IsFractionRing.injective ℂ[X] (RatFunc ℂ) (hA.trans (map_zero _).symm)
-  have ha : a = 0 := by simpa using congrArg (coeff · 0) hpoly
-  have hb : b = 0 := by simpa using congrArg (coeff · 1) hpoly
+  have ha : a = 0 := by simpa using congrArg (fun p => p.coeff 0) hpoly
+  have hb : b = 0 := by simpa using congrArg (fun p => p.coeff 1) hpoly
   have hc : c = 0 := (algebraMap ℂ (RatFunc ℂ)).injective (hB.trans (map_zero _).symm)
   exact ⟨ha, hb, hc⟩
 

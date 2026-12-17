@@ -10,11 +10,11 @@ set_option autoImplicit false
 open OnePoint
 
 /-- The standard finite-by-finite chart in the product of projective lines. -/
-def projectiveAffineChart : Set (ProjectiveLine × ProjectiveLine) :=
+noncomputable def projectiveAffineChart : Set (ProjectiveLine × ProjectiveLine) :=
   {p | p.1 ≠ sphereProjectiveEquiv (∞ : Sphere) ∧
     p.2 ≠ sphereProjectiveEquiv (∞ : Sphere)}
 
-def familyBoundaryPoints : Set (ProjectiveLine × ProjectiveLine) :=
+noncomputable def familyBoundaryPoints : Set (ProjectiveLine × ProjectiveLine) :=
   {(sphereProjectiveEquiv (∞ : Sphere), sphereProjectiveEquiv ((0 : ℂ) : Sphere)),
     (sphereProjectiveEquiv ((0 : ℂ) : Sphere), sphereProjectiveEquiv (∞ : Sphere)),
     (sphereProjectiveEquiv (∞ : Sphere), sphereProjectiveEquiv (∞ : Sphere))}

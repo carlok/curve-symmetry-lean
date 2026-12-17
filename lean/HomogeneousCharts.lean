@@ -72,6 +72,7 @@ theorem criticalZero_homogeneousChart (F : HomogeneousPairs → ℂ) (d : ℕ)
       ring
     apply hprod.congr_of_eventuallyEq
     have hopen : IsOpen {q : HomogeneousPairs | q.1 1 ≠ 0 ∧ q.2 1 ≠ 0} := by
+      rw [Set.ofPred_and]
       apply IsOpen.inter <;> exact isOpen_ne.preimage (by fun_prop)
     have hmem : homogeneousChart v ∈ {q : HomogeneousPairs | q.1 1 ≠ 0 ∧ q.2 1 ≠ 0} := by
       simp [homogeneousChart]

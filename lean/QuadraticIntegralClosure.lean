@@ -54,7 +54,7 @@ variable (h : ℂ[X])
 
 lemma quadRat_monic : (quadRat h).Monic := monic_X_pow_sub_C _ two_ne_zero
 
-lemma quadRat_natDegree : (quadRat h).natDegree = 2 := natDegree_X_pow_sub_C
+lemma quadRat_natDegree : (quadRat h).natDegree = 2 := natDegree_X_pow_sub_C _
 
 instance quadField_nontrivial : Nontrivial (QuadField h) :=
   AdjoinRoot.nontrivial _ (by

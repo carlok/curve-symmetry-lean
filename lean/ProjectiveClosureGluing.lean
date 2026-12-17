@@ -109,6 +109,7 @@ theorem family_closed_in_projective_charts (m : ℕ) (α : ℂ) :
 section AmbientTopology
 variable [TopologicalSpace (ProjectiveLine × ProjectiveLine)]
 
+set_option linter.concreteInstances false in
 /-- Conditional ambient closure theorem. Its hypotheses expose the remaining
 topology interface: four continuous charts and closedness of the projective
 equation. No particular projective topology is silently supplied. -/
