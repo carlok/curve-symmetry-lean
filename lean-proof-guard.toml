@@ -3,7 +3,7 @@
 # palomar/theorem1 has its own configuration and workflow (lean-proof-guard-palomar.yml), for its
 # pinned statements.
 # Every key and default:
-# https://github.com/carlok/lean-proof-guard/blob/af38394eef09cc3bf1eb55ad782e972acc95ff67/examples/lean-proof-guard.toml
+# https://github.com/carlok/lean-proof-guard/blob/b00ac5da6007aa40e5f1a4254f48ca2b858fac76/examples/lean-proof-guard.toml
 
 [env_audit]
 # CurveSymmetry imports the whole library.
