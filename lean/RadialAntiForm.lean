@@ -21,7 +21,7 @@ lemma weightPolynomial_coeff (P : BPoly) (m k : ℕ) :
     (weightPolynomial P m).coeff k = P.coeff (exponent (k + m) k) := by
   classical
   simp only [weightPolynomial, Polynomial.finsetSum_coeff, Polynomial.coeff_monomial,
-    Finsupp.single_apply, Finset.sum_ite_eq']
+    Finsupp.single_apply, Finset.sum_ite_eq]
   split_ifs with h
   · rfl
   · by_contra hc
@@ -31,7 +31,7 @@ lemma oppositeWeightPolynomial_coeff (P : BPoly) (m k : ℕ) :
     (oppositeWeightPolynomial P m).coeff k = P.coeff (exponent k (k + m)) := by
   classical
   simp only [oppositeWeightPolynomial, Polynomial.finsetSum_coeff, Polynomial.coeff_monomial,
-    Finsupp.single_apply, Finset.sum_ite_eq']
+    Finsupp.single_apply, Finset.sum_ite_eq]
   split_ifs with h
   · rfl
   · by_contra hc
@@ -57,9 +57,9 @@ lemma coeff_sum_weight (A : Polynomial ℂ) (m : ℕ) (s : Exponent) :
     (∑ k ∈ A.support, monomial (exponent (k + m) k) (A.coeff k)).coeff s =
       if s 0 = s 1 + m then A.coeff (s 1) else 0 := by
   classical
-  have hc : ∀ k, (exponent (k + m) k = s) ↔ (s 0 = s 1 + m ∧ k = s 1) := by
+  have hc : ∀ k, (s = exponent (k + m) k) ↔ (s 0 = s 1 + m ∧ k = s 1) := by
     intro k
-    rw [eq_comm, exponent_eq_iff]
+    rw [exponent_eq_iff]
     constructor <;> intro h <;> omega
   simp only [coeff_sum, coeff_monomial, hc]
   by_cases h : s 0 = s 1 + m
@@ -75,9 +75,9 @@ lemma coeff_sum_opposite_weight (A : Polynomial ℂ) (m : ℕ) (s : Exponent) :
     (∑ k ∈ A.support, monomial (exponent k (k + m)) (A.coeff k)).coeff s =
       if s 1 = s 0 + m then A.coeff (s 0) else 0 := by
   classical
-  have hc : ∀ k, (exponent k (k + m) = s) ↔ (s 1 = s 0 + m ∧ k = s 0) := by
+  have hc : ∀ k, (s = exponent k (k + m)) ↔ (s 1 = s 0 + m ∧ k = s 0) := by
     intro k
-    rw [eq_comm, exponent_eq_iff]
+    rw [exponent_eq_iff]
     constructor <;> intro h <;> omega
   simp only [coeff_sum, coeff_monomial, hc]
   by_cases h : s 1 = s 0 + m
@@ -101,7 +101,7 @@ theorem anti_radial_form {m : ℕ} (hm : 0 < m) {ζ : ℂ} (hζ : IsPrimitiveRoo
   refine ⟨?_, ?_, ?_⟩
   · rw [X_pow_mul_aeval, Y_pow_mul_aeval]
     ext s
-    rw [AddMonoidAlgebra.coeff_add, Finsupp.add_apply, coeff_sum_weight, coeff_sum_opposite_weight, weightPolynomial_coeff,
+    rw [AddMonoidAlgebra.coeff_add, add_apply, coeff_sum_weight, coeff_sum_opposite_weight, weightPolynomial_coeff,
       oppositeWeightPolynomial_coeff]
     by_cases hs : s ∈ P.support
     · rcases anti_support hm hζ hdeg hanti hs with h | h

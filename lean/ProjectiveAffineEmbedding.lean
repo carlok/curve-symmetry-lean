@@ -35,7 +35,7 @@ private theorem overlap_preimage_open
     · rintro ⟨v, hv, rfl⟩
       exact ⟨t v, hv, (he v).symm⟩
   rw [hs]
-  exact hD.isOpenMap_subtype_val _ (hU.preimage ht)
+  exact hD.isOpenMap_subtypeVal _ (hU.preimage ht)
 
 /-- The affine chart sends every affine-Zariski open set to an open subset of
 the chart-final projective space. The proof checks all other chart preimages
@@ -68,7 +68,7 @@ theorem affineProjectiveChart_isOpenMap : IsOpenMap affineProjectiveChart := by
       {v | v 0 ≠ 0 ∧ v 1 ≠ 0} affineZariski_both_coordinates_nonzero_open
       (projectiveChart_affine_overlap_domains 3)
       (fun v => (simultaneousInversion v).val)
-      (continuous_subtype_val.comp simultaneousInversionHomeomorph.continuous)
+      (continuous_subtypeVal.comp simultaneousInversionHomeomorph.continuous)
       simultaneousInversion_chart U hU
 
 /-- The affine chart has precisely the affine Zariski topology as its subspace

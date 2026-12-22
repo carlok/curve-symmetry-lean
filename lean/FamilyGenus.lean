@@ -134,8 +134,8 @@ variable (m α) in
 /-- G07a's isomorphism `ℂ(t)[w]/(w² − h) ≅ Frac(ℂ[X,Y]/(P_α))`, as `ℂ`-algebras. -/
 noncomputable def familyFunctionFieldAlgEquiv :
     QuadField (familyH m α) ≃ₐ[ℂ] FamilyFunctionField m α :=
-  AlgEquiv.ofRingEquiv
-    (f := RingEquiv.ofBijective (familyQuadLift m α) familyQuadLift_bijective)
+  AlgEquiv.ofCommutes
+    (RingEquiv.ofBijective (familyQuadLift m α) familyQuadLift_bijective)
     fun z => by
       rw [RingEquiv.ofBijective_apply,
         IsScalarTower.algebraMap_apply ℂ (RatFunc ℂ) (QuadField (familyH m α)),

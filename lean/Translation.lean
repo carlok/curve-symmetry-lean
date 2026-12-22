@@ -49,7 +49,7 @@ lemma lineEquation_degree (z v : ℂ) (hv : v ≠ 0) : (lineEquation z v).totalD
     have := congrArg (fun s : Exponent => s 0) h
     simp at this
   have hc : (lineEquation z v).coeff (exponent 1 0) = star v := by
-    simp [lineEquation, exponent, coeff_C_mul, coeff_X, hne, hn0]
+    simp [lineEquation, exponent, coeff_C_mul, coeff_X, hne.symm, hn0.symm]
   have hs : exponent 1 0 ∈ (lineEquation z v).support := by
     rw [mem_support_iff, hc]
     exact star_ne_zero.mpr hv

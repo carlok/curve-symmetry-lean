@@ -162,7 +162,7 @@ theorem kaehler_span_D_equiv (e : A ≃ₐ[R] B) {a : A}
   have : IsScalarTower R A B :=
     IsScalarTower.of_algebraMap_eq fun r => (e.commutes r).symm
   have : Algebra.FormallyEtale A B :=
-    Algebra.FormallyEtale.of_equiv (AlgEquiv.ofRingEquiv (f := e.toRingEquiv) fun _ => rfl)
+    Algebra.FormallyEtale.of_equiv (AlgEquiv.ofCommutes e.toRingEquiv fun _ => rfl)
   have hspan := kaehler_span_map_eq_top R A B ha
   rwa [KaehlerDifferential.map_D] at hspan
 

@@ -35,7 +35,7 @@ variable (m α) in
 /-- The chart isomorphism of G07b-3 as an isomorphism of `ℂ`-algebras. -/
 noncomputable def familyInfinityAlgEquiv :
     QuadField (familyH m α) ≃ₐ[ℂ] QuadField (familyH m (star α)) :=
-  AlgEquiv.ofRingEquiv (f := familyInfinityEquiv m α) fun r => by
+  AlgEquiv.ofCommutes (familyInfinityEquiv m α) fun r => by
     rw [familyInfinityEquiv_coe,
       IsScalarTower.algebraMap_apply ℂ ℂ[X] (QuadField (familyH m α)),
       ← Polynomial.C_eq_algebraMap, familyInfinityMap_polyC, Polynomial.C_eq_algebraMap,

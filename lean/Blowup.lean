@@ -30,8 +30,10 @@ lemma coeff_blowup (P : BPoly) (a b : ℕ) :
       have he : exponent (s 0 + s 1) (s 0) = exponent (a + b) a ↔ s = exponent a b := by
         simp only [exponent_eq_iff, exponent_zero, exponent_one]
         omega
-      simp [coeff_monomial, he]
-  | add P Q hP hQ => simp only [map_add, AddMonoidAlgebra.coeff_add, Finsupp.add_apply, hP, hQ]
+      have he' : exponent (a + b) a = exponent (s 0 + s 1) (s 0) ↔ exponent a b = s := by
+        rw [eq_comm, he, eq_comm]
+      simp [coeff_monomial, he']
+  | add P Q hP hQ => simp only [map_add, AddMonoidAlgebra.coeff_add, add_apply, hP, hQ]
 
 lemma blowup_injective : Function.Injective blowup := by
   intro P Q he

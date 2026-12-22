@@ -31,7 +31,7 @@ theorem sixtyDegree_norm : ‖sixtyDegreeCoefficient‖ = 1 := by
   simp [sixtyDegreeCoefficient, Complex.norm_exp]
 
 theorem sixtyDegree_cube : sixtyDegreeCoefficient ^ 3 = -1 := by
-  rw [sixtyDegreeCoefficient, ← Complex.exp_nat_mul]
+  rw [sixtyDegreeCoefficient, ← Complex.exp_natCast_mul]
   norm_num only [Nat.cast_ofNat]
   have he : (3 : ℂ) * ((Real.pi : ℂ) * Complex.I / 3) = Real.pi * Complex.I := by ring
   rw [he, Complex.exp_pi_mul_I]
