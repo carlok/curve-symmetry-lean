@@ -119,7 +119,9 @@ only `propext`, `Classical.choice`, and `Quot.sound`. There are no intentional
 proof placeholders in the library. Local verification was incremental, with
 warnings as errors and installed dependencies reused. Lean is 4.37.1; Mathlib
 is pinned to `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf` (tag `v4.37.1`). The move from
-Lean 4.36.0 (2026-12-22) changed proofs in 24 modules and no statement. The move from
+Lean 4.36.0 (2026-12-22) changed proofs in 24 modules and no statement; the Palomar
+development copy `palomar/theorem1`, which builds the library by path, moved with it
+(it had stayed on Lean 4.35.0 through the 4.36.0 move). The move from
 Lean 4.35.0 (2026-12-13) changed proofs in 13 modules and no statement. The move from
 Lean 4.34.0 (2026-10-16) left the audited count at 2,058; it changed proofs in five
 modules and the spelling, not the meaning, of six statements. The move from
