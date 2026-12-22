@@ -168,7 +168,7 @@ lemma kaehlerTransport_mem_regularAt (e : K ≃ₐ[ℂ] L) (O : ValuationSubring
     rintro _ ⟨_, ⟨a, ha, b, hb, rfl⟩, rfl⟩
     rw [ValuationSubring.mem_comap] at ha hb
     refine Submodule.subset_span ⟨e a, ha, e b, hb, ?_⟩
-    rw [LinearEquiv.coe_coe, kaehlerTransportEquiv_apply, kaehlerTransport_smul,
+    rw [LinearEquiv.coe_toLinearMap, kaehlerTransportEquiv_apply, kaehlerTransport_smul,
       kaehlerTransport_D]
   exact hmap ⟨ω, hω, rfl⟩
 

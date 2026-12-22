@@ -50,8 +50,8 @@ def coordinateExchangeTorusHomeomorph :
   invFun v := ⟨exchangeCoordinates v.val, (exchangeCoordinates_nonzero v.val).mpr v.property⟩
   left_inv v := Subtype.ext (exchangeCoordinates_involutive v.val)
   right_inv v := Subtype.ext (exchangeCoordinates_involutive v.val)
-  continuous_toFun := (exchangeCoordinates_continuous.comp continuous_subtype_val).subtype_mk _
-  continuous_invFun := (exchangeCoordinates_continuous.comp continuous_subtype_val).subtype_mk _
+  continuous_toFun := (exchangeCoordinates_continuous.comp continuous_subtypeVal).subtype_mk _
+  continuous_invFun := (exchangeCoordinates_continuous.comp continuous_subtypeVal).subtype_mk _
 
 theorem affineProjectiveChart_exchange (v : Fin 2 → ℂ) :
     affineProjectiveChart (exchangeCoordinates v) = (affineProjectiveChart v).swap := rfl

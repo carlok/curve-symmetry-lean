@@ -37,7 +37,7 @@ theorem continuous_invertCoordinate (i : Fin 2) :
     ext v
     exact hQ v.val v.property
   rw [hz]
-  exact (affineZariski_polynomial_zero_closed Q).preimage continuous_subtype_val
+  exact (affineZariski_polynomial_zero_closed Q).preimage continuous_subtypeVal
 
 def inversionOnDomain (i : Fin 2) (v : CoordinateNonzero i) : CoordinateNonzero i :=
   ⟨invertCoordinate i v.val, by simpa [invertCoordinate] using inv_ne_zero v.property⟩

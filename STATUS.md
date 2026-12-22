@@ -117,8 +117,9 @@ Written-declaration counts use line-anchored source declarations, including
 private/protected declarations; they are not novelty counts. The audit allows
 only `propext`, `Classical.choice`, and `Quot.sound`. There are no intentional
 proof placeholders in the library. Local verification was incremental, with
-warnings as errors and installed dependencies reused. Lean is 4.36.0; Mathlib
-is pinned to `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (tag `v4.36.0`). The move from
+warnings as errors and installed dependencies reused. Lean is 4.37.1; Mathlib
+is pinned to `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf` (tag `v4.37.1`). The move from
+Lean 4.36.0 (2026-12-22) changed proofs in 24 modules and no statement. The move from
 Lean 4.35.0 (2026-12-13) changed proofs in 13 modules and no statement. The move from
 Lean 4.34.0 (2026-10-16) left the audited count at 2,058; it changed proofs in five
 modules and the spelling, not the meaning, of six statements. The move from

@@ -118,9 +118,9 @@ theorem holoBasisVec_mem (i : ℕ) (hi : i < m) :
         S ^ (j + 2) * (W ^ 4)⁻¹ := by
       rw [familyInfinityMap_holoCoeff, ← hSdef, ← hWdef]
       field_simp
-      rw [one_div, inv_pow, inv_pow, div_eq_mul_inv, inv_inv,
-        show i + 1 + j + 1 = i + (j + 2) by ring, pow_add,
-        inv_mul_cancel_left₀ (pow_ne_zero i hs)]
+      rw [one_div, inv_pow, inv_pow,
+        show i + 1 + j + 1 = i + (j + 2) by ring, pow_add, mul_inv,
+        inv_mul_cancel_right₀ (pow_ne_zero (j + 2) hs)]
     have hval : familyInfinityMap (i + 1 + j) α (holoCoeff (i + 1 + j) α i) * (W ^ 3)⁻¹ =
         W ^ (2 * j) * Kk⁻¹ ^ (j + 2) := by
       rw [hA, hsval]

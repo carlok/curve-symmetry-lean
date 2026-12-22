@@ -23,7 +23,7 @@ theorem torusInvertCoordinate_continuous (i : Fin 2) : Continuous (torusInvertCo
     · exact v.property.1
     · exact v.property.2
   have hc : Continuous (fun v : AffineTorus => (⟨v.val, hn v⟩ : CoordinateNonzero i)) :=
-    continuous_subtype_val.subtype_mk _
+    continuous_subtypeVal.subtype_mk _
   exact ((continuous_invertCoordinate i).comp hc).subtype_mk _
 
 def simultaneousInversion (v : AffineTorus) : AffineTorus :=

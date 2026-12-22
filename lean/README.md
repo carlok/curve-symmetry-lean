@@ -246,8 +246,8 @@ No Mathlib checkout, library cache, or toolchain is duplicated.
 
 Verification environment:
 
-- Lean `leanprover/lean4:v4.36.0`.
-- Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (tag `v4.36.0`).
+- Lean `leanprover/lean4:v4.37.1`.
+- Mathlib commit `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf` (tag `v4.37.1`).
 - A local Lake project with Mathlib compiled at that commit.
 
 The script compiles all 108 mathematical modules and the aggregate import with

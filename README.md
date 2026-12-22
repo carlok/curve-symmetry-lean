@@ -6,6 +6,10 @@ maps each statement to its Lean declarations.
 
 ## News
 
+- 2026-12-22: moved to Lean 4.37.1 and Mathlib `v4.37.1`. Only proofs changed, in 24
+  modules (renamed lemmas, `coeff_monomial` and `Finsupp.single_apply` now testing
+  equality the other way round, `AlgEquiv.ofCommutes` in place of `AlgEquiv.ofRingEquiv`,
+  and one new `field_simp` normal form); no statement changed.
 - 2026-12-13: moved to Lean 4.36.0 and Mathlib `v4.36.0`. Only proofs changed, in 13
   modules (renamed lemmas, an explicit argument, `Polynomial` now an `AddMonoidAlgebra`,
   three `noncomputable` markers, and the new `concreteInstances` linter turned off for
@@ -97,7 +101,7 @@ versions checked and the remaining checks are in [CHECKS.md](CHECKS.md).
 
 ## Reproduce
 
-The root is a Lake project pinned to Lean 4.35.0 and an exact Mathlib revision.
+The root is a Lake project pinned to Lean 4.37.1 and an exact Mathlib revision.
 With Elan installed:
 
 ```sh

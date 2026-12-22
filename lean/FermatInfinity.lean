@@ -157,8 +157,8 @@ lemma fermatInfinityMap_bijective : Function.Bijective fermatInfinityMap :=
 
 /-- **R01e-1**: the chart isomorphism `x ↦ 1/s`, `y ↦ r/s`, as `ℂ`-algebras. -/
 noncomputable def fermatInfinityAlgEquiv : K₄ ≃ₐ[ℂ] K₄' :=
-  AlgEquiv.ofRingEquiv
-    (f := RingEquiv.ofBijective fermatInfinityMap fermatInfinityMap_bijective)
+  AlgEquiv.ofCommutes
+    (RingEquiv.ofBijective fermatInfinityMap fermatInfinityMap_bijective)
     fun z => by
       rw [RingEquiv.ofBijective_apply, IsScalarTower.algebraMap_apply ℂ (RatFunc ℂ) K₄,
         fermatInfinityMap_of, AlgHom.commutes, ← IsScalarTower.algebraMap_apply]
