@@ -4,6 +4,10 @@ defaultTargets = ["Challenge", "Solution"]
 
 # The Solution uses the proof library of this repository by a contained path
 # dependency; Mathlib and its dependencies are pinned through that package.
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
 [[require]]
 name = "curve_symmetry"
 path = "../.."
