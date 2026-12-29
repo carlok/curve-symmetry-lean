@@ -49,9 +49,6 @@ noncomputable def homogeneousMobius (g : MobiusMatrix) :
   ((DistribMulAction.toLinearEquiv ℂ (Fin 2 → ℂ) g).prodCongr
     (DistribMulAction.toLinearEquiv ℂ (Fin 2 → ℂ) (g.map (starRingEnd ℂ)))).toContinuousLinearEquiv
 
-lemma homogeneousMobius_apply (g : MobiusMatrix) (p : HomogeneousPairs) :
-    homogeneousMobius g p = (g • p.1, (g.map (starRingEnd ℂ)) • p.2) := rfl
-
 /-- Transport of the homogeneous critical-zero condition follows from the
 proved scalar identity. Projective chart compatibility is not assumed here. -/
 theorem family_homogeneous_critical_transport {m : ℕ} {α β k : ℂ} {g : MobiusMatrix}

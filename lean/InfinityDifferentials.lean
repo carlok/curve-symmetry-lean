@@ -81,18 +81,6 @@ theorem family_infinity_differential_spans :
         (quadLocal_D_uniformizer_spans (familyH m (star α)) 0 0
           (familyH_star_zero_point m α) hu))
 
-/-- Every differential of the function field is a multiple of the one above. -/
-theorem family_infinity_exists_coeff {x : QuadField (familyH m α)}
-    (hx : Submodule.span (QuadField (familyH m α))
-      {KaehlerDifferential.D ℂ (QuadField (familyH m α)) x} = ⊤)
-    (ω : Ω[QuadField (familyH m α)⁄ℂ]) :
-    ∃ f : QuadField (familyH m α),
-      ω = f • KaehlerDifferential.D ℂ (QuadField (familyH m α)) x := by
-  have hmem : ω ∈ Submodule.span (QuadField (familyH m α))
-      {KaehlerDifferential.D ℂ (QuadField (familyH m α)) x} := by rw [hx]; trivial
-  obtain ⟨f, hf⟩ := Submodule.mem_span_singleton.mp hmem
-  exact ⟨f, hf.symm⟩
-
 /-- Membership in the local ring at infinity is membership of the image in the conjugate
 family's local ring, for an element and for its inverse. So the units used to compare two
 readings of a coefficient correspond as well. -/

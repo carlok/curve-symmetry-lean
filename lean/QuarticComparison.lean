@@ -153,10 +153,6 @@ noncomputable def simPullEquiv (a b : ℂ) (ha : a ≠ 0) : BPoly ≃ₐ[ℂ] BP
     (by rw [simPull_comp, mul_inv_cancel₀ ha,
       show a * -(a⁻¹ * b) + b = 0 by field_simp; ring, simPull_one_zero])
 
-lemma simPullEquiv_symm_apply (a b : ℂ) (ha : a ≠ 0) (P : BPoly) :
-    (simPullEquiv a b ha).symm P = simPull a⁻¹ (-(a⁻¹ * b)) P :=
-  rfl
-
 /-- **R01f**: if a direct similarity carries the real locus of `Q` onto that of `P`, both
 irreducible with infinite real loci, then `P` and the substituted `Q` generate the same ideal. -/
 theorem similarity_span_eq {P Q : BPoly} (hP : Irreducible P) (hQ : Irreducible Q)
