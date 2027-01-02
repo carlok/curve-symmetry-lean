@@ -55,11 +55,6 @@ lemma primeValuationSubring_congr {P Q : Ideal A} [P.IsPrime] [Q.IsPrime] (hP : 
   subst h
   rfl
 
-lemma mem_primeValuationSubring {P : Ideal A} [P.IsPrime] (hP : P ≠ ⊥) (x : K) :
-    x ∈ primeValuationSubring K P hP ↔
-      ∃ (a s : A) (_ : s ∈ P.primeCompl), x = algebraMap A K a * (algebraMap A K s)⁻¹ :=
-  Iff.rfl
-
 lemma algebraMap_mem_primeValuationSubring {P : Ideal A} [P.IsPrime] (hP : P ≠ ⊥) (a : A) :
     algebraMap A K a ∈ primeValuationSubring K P hP :=
   ⟨a, 1, P.primeCompl.one_mem, by simp⟩

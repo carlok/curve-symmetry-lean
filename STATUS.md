@@ -106,10 +106,10 @@ its negative controls passed in CI on 2026-09-30 (run `36669665932`). No arXiv p
 | Metric | Value |
 |---|---:|
 | Lean source files (including aggregate) | 109 |
-| Written theorem/lemma declarations | 909 |
+| Written theorem/lemma declarations | 905 |
 | Written definitions/abbreviations/structures/inductives | 229 |
-| Lean source lines, including comments and blank lines | 15,420 |
-| Audited namespace declarations, including generated/private machinery | 2,058 |
+| Lean source lines, including comments and blank lines | 15,851 |
+| Audited namespace declarations, including generated/private machinery | 2,054 |
 | Exact dependency pins | 9 |
 | Package-test cases | 10 passing |
 

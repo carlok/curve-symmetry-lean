@@ -53,8 +53,6 @@ variable (n : ℕ) (f : ℂ[X])
 
 lemma kummerPoly_monic (hn : n ≠ 0) : (kummerPoly n f).Monic := monic_X_pow_sub_C _ hn
 
-lemma kummerRat_monic (hn : n ≠ 0) : (kummerRat n f).Monic := monic_X_pow_sub_C _ hn
-
 lemma kummerPoly_map :
     (kummerPoly n f).map (algebraMap ℂ[X] (RatFunc ℂ)) = kummerRat n f := by
   simp [kummerPoly, kummerRat, Polynomial.map_sub, Polynomial.map_pow]
