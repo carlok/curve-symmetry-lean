@@ -159,6 +159,17 @@ theorem quad_unramified_D_uniformizer :
       ← IsScalarTower.algebraMap_apply ℂ ℂ[X] (QuadField h), quadT]
   rw [hcoe, map_sub, Derivation.map_algebraMap, sub_zero]
 
+/-- At an unramified point place, a differential `f·dt` is a multiple of the differential
+of a uniformizer by the same `f`: the order of `dt` there is zero. -/
+theorem quad_unramified_coeff (hc : h.eval c ≠ 0) (f : QuadField h) :
+    ∃ u : quadLocalRing h c d hd,
+      IsLocalRing.maximalIdeal (quadLocalRing h c d hd) = Ideal.span {u} ∧
+        f • KaehlerDifferential.D ℂ (QuadField h) (quadT h) =
+          f • KaehlerDifferential.D ℂ (QuadField h) (u : QuadField h) :=
+  ⟨algebraMap (QuadRing h) (quadLocalRing h c d hd) (quadShift h c),
+    quad_unramified_uniformizer h c d hd hc,
+    by rw [quad_unramified_D_uniformizer]⟩
+
 /-! ### Ramified point places (G09a-2f) -/
 
 omit [Fact (Irreducible (quadRat h))] in
